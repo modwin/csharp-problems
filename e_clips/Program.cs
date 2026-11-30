@@ -13,11 +13,4 @@ foreach (string word in words)
     }
 }
 
-if (eWords.Count > 0)
-{
-    Console.WriteLine(string.Join(" ", eWords));
-}
-else
-{
-    Console.WriteLine("oh noes");
-}
+Console.WriteLine(eWords.Count > 0 ? string.Join(" ", eWords) : "oh noes");
