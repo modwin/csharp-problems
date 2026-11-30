@@ -1,25 +1,15 @@
 ﻿using System;
 
-var cin = Console.ReadLine();
+string input = Console.ReadLine()!;
+string[] parts = input.Split(' ');
 
 int sum = 0;
-String numString = "";
-int lastInt = 0;
-foreach (var c in cin!)
+
+for (int i = 0; i < parts.Length; i++)
 {
-    if (char.IsWhiteSpace(c))
-    {
-        sum += lastInt;
-        numString = "";
-    }
-    else
-    {
-        numString = string.Concat(numString, c);
-        lastInt = int.Parse(numString);
-    }
+    sum += int.Parse(parts[i]);
 }
 
-Console.WriteLine(sum + lastInt);
-
+Console.WriteLine(sum);
 
 
